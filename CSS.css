@@ -1,0 +1,210 @@
+/* Import Font */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Oswald:wght@500;700&display=swap');
+
+/* Variabel Warna */
+:root {
+    --primary-color: #FFD700; /* Kuning Emas/Sporty */
+    --secondary-color: #0A192F; /* Biru Gelap - untuk background/text gelap */
+    --text-color-light: #f0f0f0;
+    --text-color-dark: #333;
+    --background-dark: #121212; /* Background utama gelap */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: var(--text-color-light);
+    background-color: var(--background-dark);
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header & Navigasi */
+.header {
+    background-color: var(--secondary-color);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 3px solid var(--primary-color); /* Garis Aksen */
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.8em;
+    color: var(--primary-color);
+    letter-spacing: 2px;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+}
+
+.navbar ul li a {
+    color: var(--text-color-light);
+    text-decoration: none;
+    padding: 10px 15px;
+    margin-left: 10px;
+    transition: color 0.3s, background-color 0.3s;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.navbar ul li a:hover {
+    color: var(--secondary-color);
+    background-color: var(--primary-color);
+    border-radius: 5px;
+}
+
+/* Bagian Hero */
+.hero {
+    background: url('placeholder-sport.jpg') no-repeat center center/cover; /* Ganti dengan gambar sport/jersey berkualitas tinggi */
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+}
+
+/* Overlay gelap untuk teks lebih mudah dibaca */
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.6); 
+}
+
+.hero-content {
+    position: relative;
+    z-index: 5;
+}
+
+.hero-content h2 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 3.5em;
+    margin-bottom: 10px;
+    color: white;
+    text-shadow: 0 4px 4px rgba(0, 0, 0, 0.5);
+}
+
+.hero-content p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+    font-weight: 300;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 700;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #fff;
+    transform: scale(1.05);
+}
+
+/* Katalog Section */
+.katalog-section, .contact-section {
+    padding: 60px 0;
+    text-align: center;
+}
+
+.section-title {
+    font-family: 'Oswald', sans-serif;
+    font-size: 2.5em;
+    margin-bottom: 40px;
+    color: var(--primary-color);
+    text-transform: uppercase;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.product-card {
+    background-color: #1e1e1e;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: left;
+    transition: transform 0.3s, box-shadow 0.3s;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.product-card h4 {
+    color: var(--primary-color);
+    font-family: 'Oswald', sans-serif;
+    margin-bottom: 5px;
+}
+
+.order-btn {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-weight: 700;
+    transition: background-color 0.3s;
+}
+
+.order-btn:hover {
+    background-color: #fff;
+}
+
+/* Footer */
+.footer {
+    background-color: var(--secondary-color);
+    padding: 20px 0;
+    text-align: center;
+    border-top: 3px solid var(--primary-color);
+}
+
+.footer p {
+    font-size: 0.9em;
+    color: rgba(255, 255, 255, 0.7);
+}
